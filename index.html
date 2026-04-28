@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ব্যালেন্স শেষ - গ্রীন সিটি নেট</title>
+    <title>বিলিং নোটিশ - গ্রীন সিটি নেট</title>
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;700&family=Arvo&display=swap" rel="stylesheet">
     <style>
         * {
@@ -13,85 +13,89 @@
         }
 
         body {
-            background-color: #0d1117; /* Dark theme matching the screenshot background */
+            background-color: #f9f9f9;
             font-family: 'Hind Siliguri', sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            color: #fff;
-            padding: 20px;
+            padding: 15px;
         }
 
-        .main-container {
+        .page_404 {
+            padding: 40px 0;
+            background: #fff;
             text-align: center;
             width: 100%;
-            max-width: 650px;
+            max-width: 700px;
+            border-radius: 4px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
         }
 
-        .page-header {
-            font-size: 32px;
+        /* Top Header Styling */
+        .brand-top {
+            margin-bottom: 20px;
+        }
+
+        .brand-top h2 {
+            color: #2c3e50;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .brand-top p {
+            color: #27ae60;
+            font-size: 14px;
             font-weight: bold;
-            margin-bottom: 30px;
-        }
-
-        .page-header span {
-            color: #82e612; /* Green color from screenshot */
-        }
-
-        .card {
-            background: #fff;
-            border-radius: 8px;
-            overflow: hidden;
-            padding-bottom: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
         }
 
         .four_zero_four_bg {
             background-image: url('https://cdn.dribbble.com/users/285475/screenshots/2083086/dribbble_1.gif');
-            height: 300px;
+            height: 350px;
             background-position: center;
             background-repeat: no-repeat;
             background-size: contain;
-            margin-top: 20px;
         }
 
         .four_zero_four_bg h1 {
             font-size: 80px;
             color: #333;
             font-family: 'Arvo', serif;
-            margin-bottom: -20px;
         }
 
-        .content_box {
-            padding: 0 20px;
-            color: #333;
+        .content_box_404 {
+            margin-top: -50px;
+            padding: 0 30px;
         }
 
-        .content_box h3 {
-            font-size: 22px;
-            margin-bottom: 10px;
-            color: #e74c3c; /* Red color for alert */
+        .content_box_404 h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #d32f2f;
         }
 
-        .content_box p {
-            font-size: 17px;
-            color: #666;
+        .content_box_404 p {
+            font-size: 18px;
+            color: #555;
             line-height: 1.6;
             margin-bottom: 25px;
         }
 
         .link_404 {
             color: #fff !important;
-            padding: 12px 25px;
-            background: #e2136e; /* bKash color */
-            margin: 10px 0;
+            padding: 12px 30px;
+            background: #e2136e; /* bKash Color */
+            margin: 20px 0;
             display: inline-block;
             text-decoration: none;
-            border-radius: 4px;
+            border-radius: 5px;
             font-weight: bold;
             font-size: 18px;
             transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(226, 19, 110, 0.3);
         }
 
         .link_404:hover {
@@ -99,53 +103,49 @@
             transform: translateY(-2px);
         }
 
-        .footer-info {
-            margin-top: 20px;
-            font-size: 16px;
-            color: #444;
-            background: #f8f9fa;
-            padding: 15px;
-            border-top: 1px solid #eee;
+        .hotline-footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed #ddd;
+            font-size: 17px;
+            color: #333;
         }
 
-        .hotline {
+        .hotline-number {
             color: #e2136e;
             font-weight: bold;
-            font-size: 20px;
-        }
-
-        .sub-header {
-            color: #2ecc71;
-            font-size: 14px;
+            font-size: 22px;
+            display: block;
             margin-top: 5px;
-            font-weight: bold;
         }
     </style>
 </head>
 <body>
 
-    <div class="main-container">
-        <div class="page-header">গ্রীন সিটি <span>নেট</span></div>
-        <div class="sub-header" style="margin-bottom: 15px; color: #82e612; text-transform: uppercase; letter-spacing: 1px;">Most Trusted Broadband Of Gazipur</div>
-        
-        <div class="card">
-            <div class="four_zero_four_bg">
-                <h1>404</h1>
-            </div>
+    <section class="page_404">
+        <!-- New Cleaner Header -->
+        <div class="brand-top">
+            <h2>গ্রীন সিটি নেট</h2>
+            <p>Most Trusted Broadband Of Gazipur</p>
+        </div>
 
-            <div class="content_box">
-                <h3>আপনার সংযোগটি বিচ্ছিন্ন করা হয়েছে</h3>
-                <p>আপনার ব্যালেন্স এর মেয়াদ শেষ হওয়ার করণে সংযোগটি বন্ধ রয়েছে। লাইনটি দ্রুত চালু করতে বিকাশ এ রিচার্জ করুণ অথবা আমাদের সাথে যোগাযোগ করুণ।</p>
-                
-                <a href="https://www.bkash.com" target="_blank" class="link_404">বিকাশ পেমেন্ট</a>
+        <div class="four_zero_four_bg">
+            <h1 class="text-center">404</h1>
+        </div>
 
-                <div class="footer-info">
-                    সরাসরি যোগাযোগ করুন হটলাইন নম্বরে:<br>
-                    <span class="hotline">০১৮৬৪৮৯৯৮২২</span>
-                </div>
+        <div class="content_box_404">
+            <h3>সংযোগ বিচ্ছিন্ন করা হয়েছে</h3>
+            
+            <p>আপনার সংযোগটি ব্যালেন্স এর মেয়াদ শেষ হওয়ার করণে বন্ধ রয়েছে। লাইনটি পুনরায় চালু করতে বিকাশ এ রিচার্জ করুণ অথবা আমাদের সাথে যোগাযোগ করুণ।</p>
+            
+            <a href="https://www.bkash.com" class="link_404">বিকাশ রিচার্জ</a>
+
+            <div class="hotline-footer">
+                হটলাইন যোগাযোগ:
+                <span class="hotline-number">০১৮৬৪৮৯৯৮২২</span>
             </div>
         </div>
-    </div>
+    </section>
 
 </body>
 </html>
